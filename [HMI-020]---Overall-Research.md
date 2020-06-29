@@ -16,9 +16,9 @@ Part 1: Research Database & Coding organization
 > * [[HMI-021]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-021%5D---Research-relational-database-vs-NoSQL-database)- Research [relational database](https://en.wikipedia.org/wiki/Relational_database) vs [NoSQL database](https://en.wikipedia.org/wiki/NoSQL), and choose appropriately for project.
 > * [[HMI-022]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-022%5D--Which-NoSQL-database-to-use%3F)- Which NoSQL database to use?
 > * [[HMI-023]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-023%5D----Loose-Coupling) - What is Loose Coupling?
-> * [HMI-024] - Research terminology: [Client side MVC](https://dzone.com/articles/shift-towards-client-side-mvc)
+> * [[HMI-024]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-024%5D---Architecture-Client-side-MVC) - Architecture Client side MVC
 
 Part 2: Research Github & Website Creation
-> * [HMI-025] - Learn Git Hub
+> * [[HMI-025]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-025%5D---Learn-basics-of-Git-&-GitHub) - Learn Git & GitHub
 > * [HMI-026] - How to use [React platform](https://reactjs.org/tutorial/tutorial.html)
 
