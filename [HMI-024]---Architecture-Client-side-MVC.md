@@ -9,6 +9,7 @@ Possible options of software architectural patterns [software architectural patt
 5. Broker pattern
 6. Peer-to-peer pattern
 7. Event-bus pattern
+
 **8. Model-view-controller pattern**
 9. Blackboard pattern
 10. Interpreter pattern
