@@ -42,6 +42,16 @@ Note: you can see the repository by showing hidden files (for macs: CMD + SHIFT 
 
         git commit -m "|comments you want to have|"
 
+* _to close git commit editor command:_ 
+
+        i
+ 
+        |comments you want to have|
+
+        Ctrl + c 
+
+        :wq
+
 The following will recap the changes that occurred ("Add all files" is the comment in this example):
 
         [master (root-commit) 7c77bc4] Add all files
