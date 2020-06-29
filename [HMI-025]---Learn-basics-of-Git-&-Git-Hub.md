@@ -1,6 +1,4 @@
-# Git & Github
-
-[Link to tutorial](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
+[Link to video tutorial](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
 
 ## Work with a local repository:
 
