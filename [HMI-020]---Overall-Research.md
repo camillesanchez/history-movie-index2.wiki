@@ -25,6 +25,5 @@ Part 2 (LOE: 4h):
 
 Part 3 (LOE: 5h):
 > * Database: [[HMI-022]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-022%5D--Which-NoSQL-database-to-use%3F)- Which NoSQL database to use?
-> * Language: [[HMI-029]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-029%5D----Learn-briefly-Javascript-to-build-website) - Learn briefly Javascript to build website
-> * Platform: [[HMI-030]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-030%5D---Learn-React-to-Build-Website) - Learn React to build website
+> * Platform: [[HMI-029]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-030%5D---Learn-React-to-Build-Website) - Learn React to build website
 
