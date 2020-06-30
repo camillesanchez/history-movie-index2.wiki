@@ -20,7 +20,7 @@ Part 1:
 
 Part 2: 
 > * [[HMI-025]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-025%5D---Learn-basics-of-Git-&-GitHub) - Learn Git & GitHub
-> * [[HMI-026]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-026%5D---Creating-Virtual-Environments) - Structuring Project with Correct Documentation
-> * [[HMI-027]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-026%5D---Creating-Virtual-Environments) - Creating Virtual Environments
+> * [[HMI-026]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-026%5D----Structuring-Project-with-Correct-Documentation) - Structuring Project with Correct Documentation
+> * [[HMI-027]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-027%5D---Creating-Virtual-Environments) - Creating Virtual Environments
 > * [HMI-028] - How to use [React platform](https://reactjs.org/tutorial/tutorial.html) to create website
 
