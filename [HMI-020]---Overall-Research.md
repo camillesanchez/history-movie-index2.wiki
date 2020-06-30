@@ -2,7 +2,7 @@
 
 **Priority:** Priority 1
 
-**Level of Effort (LOE) Estimate:** 5 hours
+**Level of Effort (LOE) Estimate:** 8 hours
 
 As {a researcher}, I want to {research different ways of structuring my project}, so that {I know which structure will be more appropriate to structure and code my project to avoid any mishap}.
 
