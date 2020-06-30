@@ -14,7 +14,6 @@ Given {an extensive research}, when {analyzed}, then {I will find the best struc
 
 Part 1: 
 > * Database: [[HMI-021]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-021%5D---Research-relational-database-vs-NoSQL-database)- Research [relational database](https://en.wikipedia.org/wiki/Relational_database) vs [NoSQL database](https://en.wikipedia.org/wiki/NoSQL), and choose appropriately for project.
-> * Database: [[HMI-022]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-022%5D--Which-NoSQL-database-to-use%3F)- Which NoSQL database to use?
 > * Write Code: [[HMI-023]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-023%5D----Loose-Coupling) - What is Loose Coupling?
 > * Architecture:   [[HMI-024]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-024%5D---Architecture-Client-side-MVC) - Architecture Client side MVC
 
@@ -25,5 +24,6 @@ Part 2:
 > * Write Code: [[HMI-028]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-028%5D----Write-a-README-file) - Write a README file
 
 Part 3:
+> * Database: [[HMI-022]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-022%5D--Which-NoSQL-database-to-use%3F)- Which NoSQL database to use?
 > * Platform: [HMI-029] - How to use [React platform](https://reactjs.org/tutorial/tutorial.html) to create website
 
