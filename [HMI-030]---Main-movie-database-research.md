@@ -3,7 +3,7 @@
 
 **Priority:** Priority 1
 
-**Level of Effort (LOE) Estimate:** 2 hours
+**Level of Effort (LOE) Estimate:** 3 hours
 
 
 **As** {a researcher}, **I want to** {find an exhaustive movie database}, **so that** {I can later sort the films}.
