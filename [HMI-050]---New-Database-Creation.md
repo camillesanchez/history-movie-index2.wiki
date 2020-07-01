@@ -14,10 +14,10 @@
 
 **Tasks:**
 
-Part1: No-SQL Database
+Part1: No-SQL Database (LOE: 5/6h)
 > * [HMI-051] - Research and learn selected No-SQL database
 > * [HMI-052] - Create the structure for the No-SQL database
 
-Part2: Adding Movies to database
+Part2: Adding Movies to database (LOE: 5/4h)
 > * [HMI-053] - Use Code to add the already sorted movies
 > * [HMI-054] - Check database for films sorting
