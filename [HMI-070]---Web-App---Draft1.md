@@ -14,13 +14,13 @@
 
 **Tasks:**
 
-Part1: From centuries up to film list
+Part1: From centuries up to film list (LOE: 5/6h)
 > * [HMI-071] - Create a timeline by centuries
 > * [HMI-072] - Once century seleted, make all events in this century appear
 > * [HMI-073] - For specific event, make themes appear
 > * [HMI-074] - Create button with different film types
 
-Part2: Film list up to selected film + additional functionalities
+Part2: Film list up to selected film + additional functionalities (LOE: 5/6h)
 > * [HMI-075] - Once film type selected, list of films appear
 > * [HMI-076] - Once film selected, list of information of film appear + blurb on time period
 > * [HMI-077] - Make return buttons
