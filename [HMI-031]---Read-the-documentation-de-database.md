@@ -7,6 +7,8 @@ IMDbPY - "python package for retrieving and managing the data of the IMDb movie 
 * simple and complete API
 * released under the terms of the GPL 2 license ([full license](https://raw.githubusercontent.com/alberanid/imdbpy/master/LICENSE.txt), [simpler license explanation](https://dev.to/genichm/explain-gplv2-license-like-i-am-five-570g))
 
+[Link to the detailed documentation](https://imdbpy.readthedocs.io/en/latest/usage/quickstart.html) on how to use the IMDbPY database
+
 ### Installation:
 
 * latest version from GitHub repository:
@@ -167,3 +169,41 @@ list of retrieved information sets and keys can be taken from **infoset2keys**
          'The Chicago Dream is that big'
 
 ### to retrieve an object: either get_ or search_
+
+## Parsing data
+
+attributes:
+
+* **currentRole** - name of the character the actor played
+
+         movie = ia.get_movie('0075860')
+         movie
+         <Movie id:0075860[http] title:_Close Encounters of the Third Kind (1977)_>
+         actor = movie['cast'][6]
+         actor
+         <Person id:0447230[http] name:_Kemmerling, Warren J._>
+         actor['name']
+         'Warren J. Kemmerling'
+         actor.currentRole
+         'Wild Bill'
+
+*  **notes** - AKA name for the actor or an “uncredited” notice
+         actor.notes
+         '(as Warren Kemmerling)'
+
+* in - check if an actor in a specific movie
+
+         movie
+         <Movie id:0075860[http] title:_Close Encounters of the Third Kind (1977)_>
+         actor
+         <Person id:0447230[http] name:_Kemmerling, Warren J._>
+         actor in movie
+         True
+         crew_member
+         <Person id:0330589[http] name:_Gordon, Sam_>
+         crew_member in movie
+         True
+         person
+         <Person id:0000210[http] name:_Roberts, Julia (I)_>
+         person in movie
+         False
