@@ -14,12 +14,12 @@
 
 **Tasks:**
 
-Part1: Creating Base dictionaries: Keywords & Historical Periods & Categories differentiators
+Part1: Creating Base dictionaries: Keywords & Historical Periods & Categories differentiators (LOE: 6/8h)
 > * [HMI-041] - Create a dictionary with every historical period and their associated keywords
 > * [HMI-042] - Compare dictionary keywords with words in specific categories (film type, title, synopsis)
 > * [HMI-043] - Search for key terms to differentiate the 3 categories of film + create list/ dict of terms
 
-Part2: Code the sorting
+Part2: Code the sorting (LOE: 8/10h)
 > * [HMI-044] - Code to sort the films based on [HMI-043]
 > * [HMI-045] - Add films to database
 > * [HMI-046] - Check database for films sorting
