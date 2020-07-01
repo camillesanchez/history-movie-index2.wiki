@@ -4,10 +4,10 @@
 An MVP solution that will allow me to find movies set in a specific period in History.
 
 * Overall MVP1 design
-![overall image](https://github.com/camillesanchez/history-movie-index/blob/master/general.png)
+![overall image](https://github.com/camillesanchez/history-movie-index2/blob/master/photos/wiki/general.png)
 
 * User interaction with Website:
-![website template](https://github.com/camillesanchez/history-movie-index/blob/master/Website.png)
+![website template](https://github.com/camillesanchez/history-movie-index2/blob/master/photos/wiki/Website.png)
 
 # User Stories:
 
