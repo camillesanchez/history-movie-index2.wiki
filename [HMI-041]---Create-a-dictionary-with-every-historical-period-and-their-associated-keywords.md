@@ -1,11 +1,15 @@
 ## Scraping Historical Periods to create Dictionary
 
-1. From Wikipedia:![https://en.wikipedia.org/wiki/History_by_period](History by Periods)
+1. From Wikipedia: [History by Periods](https://en.wikipedia.org/wiki/History_by_period)
+
 Pros: Data is very precise. Wikipedia website will always be active and updated
+
 Cons: Data is not formatted the same way, so difficult to work with
 
 2. Another website like [Totally Timelines](https://www.totallytimelines.com/historical-time-periods/)
+
 Pros: Data is good
+
 Cons: Not a popular website, so not necessarily updated often
 
 I have started website 1. but when looking at all the differences of formatting within the page, I realized that it would be easier to use another website, which I did, and **finalized the creation of a dictionary using website 2.** Once the project is closer to the end, I might revisit the code for website 1. 
