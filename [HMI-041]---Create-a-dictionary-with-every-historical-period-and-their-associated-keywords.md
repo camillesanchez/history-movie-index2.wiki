@@ -2,19 +2,17 @@
 
 1. From Wikipedia: [History by Periods](https://en.wikipedia.org/wiki/History_by_period)
 
-Pros: Data is very precise. Wikipedia website will always be active and updated
+        Pros: Data is very precise. Wikipedia website will always be active and updated
 
-Cons: Data is not formatted the same way, so difficult to work with
+        Cons: Data is not formatted the same way, so difficult to work with
 
 2. Another website like [Totally Timelines](https://www.totallytimelines.com/historical-time-periods/)
 
-Pros: Data is good
+        Pros: Data is good
 
-Cons: Not a popular website, so not necessarily updated often
+        Cons: Not a popular website, so not necessarily updated often
 
--> I have started website 1. but because of all the differences in formatting, I decided to use website 2., and **finalized the creation of the historical dictionary** 
-
-(Once the project is closer to the end, I might revisit the code for website 1.)
+--> Started with website 1. but because of differences in formatting between periods, used website 2. instead, and **finalized the creation of the historical dictionary** (Once project is finalized, I might revisit the code for website 1.)
 
 ### BeautifulSoup
 
