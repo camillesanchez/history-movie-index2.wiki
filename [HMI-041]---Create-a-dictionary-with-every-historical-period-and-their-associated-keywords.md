@@ -12,7 +12,9 @@ Pros: Data is good
 
 Cons: Not a popular website, so not necessarily updated often
 
-I have started website 1. but when looking at all the differences of formatting within the page, I realized that it would be easier to use another website, which I did, and **finalized the creation of a dictionary using website 2.** Once the project is closer to the end, I might revisit the code for website 1. 
+-> I have started website 1. but because of all the differences in formatting, I decided to use website 2., and **finalized the creation of the historical dictionary** 
+
+(Once the project is closer to the end, I might revisit the code for website 1.)
 
 ### BeautifulSoup
 
