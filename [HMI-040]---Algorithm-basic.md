@@ -15,9 +15,9 @@
 **Tasks:**
 
 Part1: Creating Base dictionaries: Keywords & Historical Periods & Categories differentiators (LOE: 6/8h)
-> * [[HMI-041]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-041%5D---Create-a-dictionary-with-every-historical-period-and-their-associated-keywords) - Create a dictionary with every historical period
-> * [HMI-042] - Compare dictionary keywords with words in specific categories (film type, title, synopsis)
-> * [HMI-043] - Search for key terms to differentiate the 3 categories of film + create list/ dict of terms
+> * [[HMI-041]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-041%5D---Create-a-dictionary-with-every-historical-period-and-their-associated-keywords) - Create a dictionary with every historical period, and their keywords
+> * [[HMI-042]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-042%5D---IMDb-keywords-to-use-to-compare-with-historical-dictionary) - IMDb keywords to use to compare with historical dictionary (film type, title, synopsis)
+> * [[HMI-043]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-043%5D---Search-for-key-terms-to-differentiate-the-3-categories-of-film---create-list--dict-of-terms) - Search for key terms to differentiate the 3 categories of film + create list/ dict of terms
 
 Part2: Code the sorting (LOE: 8/10h)
 > * [HMI-044] - Code to sort the films based on [HMI-043]
