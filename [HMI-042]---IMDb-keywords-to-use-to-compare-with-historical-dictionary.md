@@ -33,3 +33,10 @@ class DOMHTMLSearchMovieAdvancedParser(DOMParserBase):
 In _cli.py_ :
 
        def search_item(args): 
+
+## IMDbPY Documentation
+
+* [Documentation & Data Dictionary: IMDb and Box Office Mojo](file:///Users/camillesanchez/Downloads/Documentation%20&%20Data%20Dictionary%20-%20IMDb%20and%20Box%20Office%20Mojo%20(1).pdf)
+* [IMDbPY Documentation](https://buildmedia.readthedocs.org/media/pdf/imdbpy/stable/imdbpy.pdf)
+* [IMDbPY Interfaces](https://www.imdb.com/interfaces/)
+* [IMDbPY SQL database](https://imdbpy.sourceforge.io/docs/README.sqldb.txt)
