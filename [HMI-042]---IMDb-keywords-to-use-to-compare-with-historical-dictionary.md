@@ -39,4 +39,3 @@ In _cli.py_ :
 * [Documentation & Data Dictionary: IMDb and Box Office Mojo](https://github.com/camillesanchez/history-movie-index2/blob/master/photos/wiki_pdf/Documentation_IMDb.pdf)
 * [IMDbPY Documentation](https://buildmedia.readthedocs.org/media/pdf/imdbpy/stable/imdbpy.pdf)
 * [IMDbPY Interfaces](https://www.imdb.com/interfaces/)
-* [IMDbPY SQL database](https://imdbpy.sourceforge.io/docs/README.sqldb.txt)
