@@ -13,7 +13,7 @@ Given {an extensive research}, when {analyzed}, then {I will find the best struc
 **Tasks:**
 
 Part 1 (LOE: 3h): 
-> * Database: [[HMI-021]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-021%5D---Research-relational-database-vs-NoSQL-database)- Research [relational database](https://en.wikipedia.org/wiki/Relational_database) vs [NoSQL database](https://en.wikipedia.org/wiki/NoSQL), and choose appropriately for project.
+> * Database: [[HMI-021]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-021%5D---RDBMS-vs-NoSQL-database)- Research [RDBMS](https://en.wikipedia.org/wiki/Relational_database) vs [NoSQL](https://en.wikipedia.org/wiki/NoSQL) databases, and choose appropriately for project.
 > * Write Code: [[HMI-022]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-022%5D----Loose-Coupling) - What is Loose Coupling?
 > * Architecture:   [[HMI-023]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-023%5D---Architecture-Client-side-MVC) - Architecture Client side MVC
 
