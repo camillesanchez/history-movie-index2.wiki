@@ -1,16 +1,16 @@
-**User Story Title:** New Database Creation
+**User Story Title:** SQLAlchemy Database
 
 **Priority:** Priority 3
 
-**Level of Effort (LOE) Estimate:** 8/10 hours
+**Level of Effort (LOE) Estimate:** 6/8 hours
 
 
-**As** {a software engineer}, **I want to** {create a database that will categorize all the movies depending on the algorithm - thus if the algorithm is not precise enough we will be able to look through the "others" section to affine the selection}, **so that** {we can use the historical movies in the website}.
+**As** {a software engineer}, **I want to** {create an SQLAlchemy database that will store all the IMDB movies - with only the necessary information for our project - all the periods and subperiods, and all their associated historical keywords}, **so that** {we can use our algorithm to find the appropriate films for a user search}.
 
 
 **Acceptance Criteria (AC) / Exit Criteria (EC):**
 
-**Given** {the algorithm specificity}, **when** {the database is run through the algorithm}, **then** {we get a new database}.
+**Given** {the complete database and a functioning algorithm}, **when** {the user selects certain criteria for a movie search}, **then** {we will be able to select the exact films from the database}.
 
 **Tasks:**
 
