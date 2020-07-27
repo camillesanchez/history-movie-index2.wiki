@@ -14,10 +14,16 @@
 
 **Tasks:**
 
-Part1: No-SQL Database (LOE: 5/6h)
-> * [HMI-051] - Research and learn selected No-SQL database
-> * [HMI-052] - Create the structure for the No-SQL database
+Part1: Create _Film_ Table in SQLAlchemy Database (LOE: 2/3h)
+> * [HMI-051] - Import IMDB datasets, Select useful dataset & Retrieve the necessary movie info (IMDB ID, Movie Titles & Genre)
+> * [HMI-052] - Create the structure for the SQLAlchemy database & Create the _Film_ Table with [HMI-051] data
+> * [HMI-053] - Using IMDbPy, retrieve Synopsis & Plots & Add them to _Film_ Table
 
-Part2: Adding Movies to database (LOE: 5/4h)
-> * [HMI-053] - Use Code to add the already sorted movies
-> * [HMI-054] - Check database for films sorting
+Part2: Create _Period_ & _SubPeriod_ Tables in SQLAlchemy Database (LOE: 2/3h)
+> * [HMI-054] - Research timeperiods & Create a dictionary or JSON to store all historical periods, subperiods, dates, locations and associated keywords
+> * [HMI-055] - Create _Period_ & _SubPeriod_ Tables with [HMI-054] data on the periods (do not include keywords)
+> * [HMI-056] - Link _Period_ & _SubPeriod_ Tables 
+
+Part2: Create _Keyword_ Table in SQLAlchemy Database (LOE: 2/3h)
+> * [HMI-057] - Create _Keyword_ Table with [HMI-054] keywords
+> * [HMI-058] - Link both _Keyword_ Table and _SubPeriod_ Table
