@@ -1,1 +1,1 @@
-r
+Learn Javascript with [Codecademy](https://www.codecademy.com/learn/introduction-to-javascript)
