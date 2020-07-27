@@ -25,4 +25,4 @@ Part 2 (LOE: 4h):
 
 Part 3 (LOE: 5h):
 > * Platform: [[HMI-028]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-028%5D---Learn-React-to-Build-Website) - Learn React to build website
-
+> * Learn Javascript: [[HMI-029]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-029%5D%5D---Learn-Javascript) - Learn Javascript
