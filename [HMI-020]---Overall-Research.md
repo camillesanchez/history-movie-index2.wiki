@@ -14,16 +14,15 @@ Given {an extensive research}, when {analyzed}, then {I will find the best struc
 
 Part 1 (LOE: 3h): 
 > * Database: [[HMI-021]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-021%5D---Research-relational-database-vs-NoSQL-database)- Research [relational database](https://en.wikipedia.org/wiki/Relational_database) vs [NoSQL database](https://en.wikipedia.org/wiki/NoSQL), and choose appropriately for project.
-> * Write Code: [[HMI-023]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-023%5D----Loose-Coupling) - What is Loose Coupling?
-> * Architecture:   [[HMI-024]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-024%5D---Architecture-Client-side-MVC) - Architecture Client side MVC
+> * Write Code: [[HMI-022]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-022%5D----Loose-Coupling) - What is Loose Coupling?
+> * Architecture:   [[HMI-023]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-023%5D---Architecture-Client-side-MVC) - Architecture Client side MVC
 
 Part 2 (LOE: 4h): 
-> * Platform: [[HMI-025]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-025%5D---Learn-basics-of-Git-&-GitHub) - Learn Git & GitHub
-> * Organization: [[HMI-026]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-026%5D----Structuring-Project-with-Correct-Documentation) - Structuring Project with Correct Documentation
-> * Write Code: [[HMI-027]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-027%5D---Creating-Virtual-Environments) - Creating Virtual Environments
-> * Write Code: [[HMI-028]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-028%5D----Write-a-README-file) - Write a README file
+> * Platform: [[HMI-024]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-024%5D---Learn-basics-of-Git-&-GitHub) - Learn Git & GitHub
+> * Organization: [[HMI-025]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-025%5D----Structuring-Project-with-Correct-Documentation) - Structuring Project with Correct Documentation
+> * Write Code: [[HMI-026]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-026%5D---Creating-Virtual-Environments) - Creating Virtual Environments
+> * Write Code: [[HMI-027]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-027%5D----Write-a-README-file) - Write a README file
 
 Part 3 (LOE: 5h):
-> * Database: [[HMI-022]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-022%5D--Which-NoSQL-database-to-use%3F)- Which NoSQL database to use?
-> * Platform: [[HMI-029]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-030%5D---Learn-React-to-Build-Website) - Learn React to build website
+> * Platform: [[HMI-028]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-028%5D---Learn-React-to-Build-Website) - Learn React to build website
 
