@@ -20,7 +20,7 @@ Part1: Create _Film_ Table in SQLAlchemy Database (LOE: 2/3h)
 > * [HMI-053] - Using IMDbPy, retrieve Synopsis & Plots & Add them to _Film_ Table
 
 Part2: Create _Period_ & _SubPeriod_ Tables in SQLAlchemy Database (LOE: 2/3h)
-> * [HMI-054] - Research timeperiods & Create a dictionary or JSON to store all historical periods, subperiods, dates, locations and associated keywords
+> * [[HMI-054]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-054%5D---Research-time-periods-&-Create-a-dictionary-or-JSON-to-store-all-historical-periods,-subperiods,-dates,-locations-and-associated-keywords) - Research timeperiods & Create a dictionary or JSON to store all historical periods, subperiods, dates, locations and associated keywords
 > * [HMI-055] - Create _Period_ & _SubPeriod_ Tables with [HMI-054] data on the periods (do not include keywords)
 > * [HMI-056] - Link _Period_ & _SubPeriod_ Tables 
 
