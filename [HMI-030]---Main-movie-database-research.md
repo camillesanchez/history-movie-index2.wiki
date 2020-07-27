@@ -14,6 +14,5 @@
 **Given** {an extensive movie database}, **when** {used}, **then** {I can retrieve the title, synopsis and the film genre to be analyzed through the algorithm}.
 
 **Tasks:**
-> * [[HMI-031]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-031%5D---Read-the-documentation-de-database) - Read the documentation de database
-> * [HMI-032] - Study code of database
-> * [HMI-033] - Check how to retrieve data from database
+> * [[HMI-031]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-031%5D--Read-the-documentation-of-database-&-Study-code-of-database) - Read the documentation of database & Study code of database
+> * [[HMI-032]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-032%5D---Retrieve-data-from-database) - Retrieve data from database
