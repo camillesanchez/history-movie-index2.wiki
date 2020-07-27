@@ -2,7 +2,7 @@
 
 **Priority:** Priority 1
 
-**Level of Effort (LOE) Estimate:** 12 hours
+**Level of Effort (LOE) Estimate:** 57 hours
 
 As {a researcher}, I want to {research different ways of structuring my project}, so that {I know which structure will be more appropriate to structure and code my project to avoid any mishap}.
 
@@ -23,6 +23,8 @@ Part 2 (LOE: 4h):
 > * Write Code: [[HMI-026]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-026%5D---Creating-Virtual-Environments) - Creating Virtual Environments
 > * Write Code: [[HMI-027]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-027%5D----Write-a-README-file) - Write a README file
 
-Part 3 (LOE: 5h):
+Part 3 (LOE: 20h):
 > * Platform: [[HMI-028]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-028%5D---Learn-React-to-Build-Website) - Learn React to build website
-> * Learn Javascript: [[HMI-029]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-029%5D%5D---Learn-Javascript) - Learn Javascript
+
+Part 4 (LOE: 30h):
+> * Coding Language: [[HMI-029]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-029%5D%5D---Learn-Javascript) - Learn Javascript
