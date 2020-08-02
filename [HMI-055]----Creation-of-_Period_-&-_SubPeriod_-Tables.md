@@ -1,0 +1,2 @@
+* Link to create [a bidirectional one-to-many relationship between classes](https://www.kite.com/python/examples/4729/sqlalchemy-add-a-bidirectional-one-to-many-relationship-between-classes)
+* Link to create [a bidirectional many-to-many relationship between classes](https://www.kite.com/python/examples/4838/sqlalchemy-add-a-bidirectional-many-to-many-relationship-between-classes)
