@@ -2,22 +2,23 @@
 
 **Priority:** Priority 3
 
-**Level of Effort (LOE) Estimate:** 6/8 hours
+**Level of Effort (LOE) Estimate:** 8/10 hours
 
 
-**As** {a software engineer}, **I want to** {create an SQLAlchemy database that will store all the IMDB movies - with only the necessary information for our project - all the periods and subperiods, and all their associated historical keywords}, **so that** {we can use our algorithm to find the appropriate films for a user search}.
+**As** {a software engineer}, **I want to** {create an SQLAlchemy database that will store all the periods and subperiods and their historical keywords}, **so that** {we can use it to get the keywords from the subperiod (and period) chosen by the user}.
 
 
 **Acceptance Criteria (AC) / Exit Criteria (EC):**
 
-**Given** {the complete database and a functioning algorithm}, **when** {the user selects certain criteria for a movie search}, **then** {we will be able to select the exact films from the database}.
+**Given** {this functioning portion of the database}, **when** {the user selects the subperiod he wants to find a movie for}, **then** {we will be able to use this query to select the films from the database}.
 
 **Tasks:**
 
-Part1: Create _Film_ Table in SQLAlchemy Database (LOE: 2/3h)
-> * [HMI-051] - Import IMDB datasets, Select useful dataset & Retrieve the necessary movie info (IMDB ID, Movie Titles & Genre)
-> * [HMI-052] - Create the structure for the SQLAlchemy database & Create the _Film_ Table with [HMI-051] data
-> * [HMI-053] - Using IMDbPy, retrieve Synopsis & Plots & Add them to _Film_ Table
+Part1: Create _Film_, _Genre_, _Plot_ and _Synopsis Tables in SQLAlchemy Database (LOE: 4/5h)
+> * [HMI-051] - Import data:
+1. using IMDb dataset (title.basics.tsv) (IMDB ID, Movie Titles (primary and original), Genres, Release date, runtime, year), and 2. using the IMDbPY modules (plots, synopsis, directors, writers, cast, image_url and IMDb_url)
+> * [HMI-052] - Create the structure for the SQLAlchemy database (Image below)
+> * [HMI-053] - Create the  _Film_, _Genre_, _Plot_ and _Synopsis Table with [HMI-051] data (Film-Genre: many-to-many relationship/ Film-Synopsis & Film-Plots: 1 to many relationships)
 
 Part2: Create _Period_ & _SubPeriod_ Tables in SQLAlchemy Database (LOE: 2/3h)
 > * [[HMI-054]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-054%5D---Research-time-periods-&-Create-a-dictionary-or-JSON-to-store-all-historical-periods,-subperiods,-dates,-locations-and-associated-keywords) - Research timeperiods & Create a dictionary or JSON to store all historical periods, subperiods, dates, locations and associated keywords
@@ -25,6 +26,13 @@ Part2: Create _Period_ & _SubPeriod_ Tables in SQLAlchemy Database (LOE: 2/3h)
 
 Part2: Create _Keyword_ Table in SQLAlchemy Database (LOE: 2/3h)
 > * [HMI-056] - Create _Keyword_ Table with [HMI-054] keywords
-> * [HMI-057] - Link both _SubPeriod_ Table and _Keyword_ Table in a many-to-many relationship (creating a _subperiod_keyword_ association table)
+> * [HMI-057] - Link both _SubPeriod_ Table and _Keyword_ Table in a many-to-many relationship
+
+### Notes: 
+### 1. IMDb's title.basics.tsv file has 7,001,595 films so we will be working with an extract of the database.
+### 2. Keywords will have to be reviewed to be more precise.
+
+</br>
+</br>
 
 ![database structure](https://github.com/camillesanchez/history-movie-index2/blob/my_working_branch/Docs%20for%20Wiki/photos/Database_structure.jpg)
