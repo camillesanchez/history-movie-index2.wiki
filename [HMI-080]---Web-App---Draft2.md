@@ -13,8 +13,6 @@
 **Given** {a simple browser}, **when** {logged in}, **then** {results are nicely presented on a website}.
 
 **Tasks:**
-> * [HMI-081] - Improve design
-> * [HMI-082] - Create option to create user profiles
-> * [HMI-083] - Create an option to report an error in the categorizing of the films
-> * [HMI-084] - Create option for historian profiles to comment/grade accuracy
-> * [HMI-085] - Test all above functions to ensure full functionning of web app
+> * [HMI-081] - Link Flask & React Improve design
+> * [HMI-082] - Get Data from database and send it via Flask to React as a JSON
+> * [HMI-083] - Improve Web App design
