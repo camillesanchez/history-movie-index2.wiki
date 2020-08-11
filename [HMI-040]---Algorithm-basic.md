@@ -2,7 +2,7 @@
 
 **Priority:** Priority 2
 
-**Level of Effort (LOE) Estimate:** 14/18 hours
+**Level of Effort (LOE) Estimate:** 5/6 hours
 
 
 **As** {a software engineer}, **I want to** {analyse key terms in the data retrieved (film type, title, synopsis) for every film of the database}, **so that** {I can start separating the films into 3 rough categories: 1. Films inspired on true events (correct historical context but a fictional story), 2. Films based on a true story (both context and characters are true), and 3. others}.
@@ -14,12 +14,18 @@
 
 **Tasks:**
 
-Part1: Creating Base dictionaries: Keywords & Historical Periods & Categories differentiators (LOE: 6/8h)
 > * [[HMI-041]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-041%5D---Create-a-dictionary-with-every-historical-period-and-their-associated-keywords) - Create a dictionary with every historical period, and their keywords
-> * [[HMI-042]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-042%5D---IMDb-keywords-to-use-to-compare-with-historical-dictionary) - IMDb keywords to use to compare with historical dictionary (film type, title, synopsis)
-> * [[HMI-043]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-043%5D---Search-for-key-terms-to-differentiate-the-3-categories-of-film---create-list--dict-of-terms) - Search for key terms to differentiate the 3 categories of film + create list/ dict of terms
+> * [HMI-041] - Use SQLAlchemy database to sort to select film from a subperiod in database:
 
-Part2: Code the sorting (LOE: 8/10h)
-> * [HMI-044] - Code to sort the films based on [HMI-043]
-> * [HMI-045] - Add films to database
-> * [HMI-046] - Check database for films sorting
+    select f.*
+    from film f
+        join plot p on p.film_id = f.id
+        join keyword_plot kp on p.id = kp.plot_id
+        join keyword k on kp.keyword_id = k.id
+        join keyword_subperiod ks on k.id = ks.keyword_id
+        join subperiod s on ks.subperiod_id = s.id
+    where s.id = (id number)
+
+> * [HMI-046] - Check the database for films sorting and keyword accurateness
+
+# Note keywords need to be reviewed so that the sorting is more accurate.
