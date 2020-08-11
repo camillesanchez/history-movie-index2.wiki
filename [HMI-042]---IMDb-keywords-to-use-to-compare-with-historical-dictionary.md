@@ -5,10 +5,11 @@ Where to look for details about movie:
 * Plot Summary
 * Film Synopsis
 * (Plot Keywords)
-* (Parents Guide)
 
+To do the selection of films
 1. Look for dates and/or location and/ or time period name
 2. Look for keywords of historical dictionary
+3. Look for the genre of a film
 
 ## IMDbPY database functions to use
 
