@@ -21,8 +21,10 @@ Part1: Create _Film_ Table in SQLAlchemy Database (LOE: 2/3h)
 
 Part2: Create _Period_ & _SubPeriod_ Tables in SQLAlchemy Database (LOE: 2/3h)
 > * [[HMI-054]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-054%5D---Research-time-periods-&-Create-a-dictionary-or-JSON-to-store-all-historical-periods,-subperiods,-dates,-locations-and-associated-keywords) - Research timeperiods & Create a dictionary or JSON to store all historical periods, subperiods, dates, locations and associated keywords
-> * [[HMI-055]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-055%5D----Creation-of-_Period_-&-_SubPeriod_-Tables) - Create _Period_ & _SubPeriod_ Tables with [HMI-054] data on the periods (do not include keywords), and Link _Period_ Table to _SubPeriod_ Table 
+> * [[HMI-055]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-055%5D----Creation-of-_Period_-&-_SubPeriod_-Tables) - Create _Period_ & _SubPeriod_ Tables with [HMI-054] data on the periods (do not include keywords), and Link _Period_ Table to _SubPeriod_ Table in a 1-to-many relationship.
 
 Part2: Create _Keyword_ Table in SQLAlchemy Database (LOE: 2/3h)
 > * [HMI-056] - Create _Keyword_ Table with [HMI-054] keywords
-> * [HMI-057] - Link both _Keyword_ Table and _SubPeriod_ Table
+> * [HMI-057] - Link both _SubPeriod_ Table and _Keyword_ Table in a many-to-many relationship (creating a _subperiod_keyword_ association table)
+
+![database structure](https://github.com/camillesanchez/history-movie-index2/blob/my_working_branch/Docs%20for%20Wiki/photos/Database_structure.jpg)
