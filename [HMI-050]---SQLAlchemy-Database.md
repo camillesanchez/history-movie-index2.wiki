@@ -22,11 +22,11 @@ Part1: Create _Film_, _Genre_, _Plot_ and _Synopsis Tables in SQLAlchemy Databas
 
 Part2: Create _Period_ & _SubPeriod_ Tables in SQLAlchemy Database (LOE: 2/3h)
 > * [[HMI-055]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-055%5D---Research-time-periods-&-Create-a-dictionary-or-JSON-to-store-all-historical-periods,-subperiods,-dates,-locations-and-associated-keywords) - Research timeperiods & Create a dictionary or JSON to store all historical periods, subperiods, dates, locations and associated keywords
-> * [[HMI-055]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-055%5D----Creation-of-_Period_-&-_SubPeriod_-Tables) - Create _Period_ & _SubPeriod_ Tables with [HMI-054] data on the periods (do not include keywords), and Link _Period_ Table to _SubPeriod_ Table in a 1-to-many relationship.
+> * [HMI-056] - Create _Period_ & _SubPeriod_ Tables with [HMI-054] data on the periods (do not include keywords), and Link _Period_ Table to _SubPeriod_ Table in a 1-to-many relationship.
 
 Part2: Create _Keyword_ Table in SQLAlchemy Database (LOE: 2/3h)
-> * [HMI-056] - Create _Keyword_ Table with [HMI-054] keywords
-> * [HMI-057] - Link both _SubPeriod_ Table and _Keyword_ Table in a many-to-many relationship
+> * [HMI-057] - Create _Keyword_ Table with [HMI-055] keywords
+> * [HMI-058] - Link both _SubPeriod_ Table and _Keyword_ Table in a many-to-many relationship
 
 * Link to create [a bidirectional one-to-many relationship between classes](https://www.kite.com/python/examples/4729/sqlalchemy-add-a-bidirectional-one-to-many-relationship-between-classes)
 * Link to create [a bidirectional many-to-many relationship between classes](https://www.kite.com/python/examples/4838/sqlalchemy-add-a-bidirectional-many-to-many-relationship-between-classes)
