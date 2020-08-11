@@ -28,4 +28,4 @@
 
 > * [HMI-046] - Check the database for films sorting and keyword accurateness
 
-# Note keywords need to be reviewed so that the sorting is more accurate.
+### Note: keywords need to be reviewed so that the sorting is more accurate.
