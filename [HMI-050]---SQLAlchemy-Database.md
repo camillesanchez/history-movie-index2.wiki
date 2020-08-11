@@ -28,6 +28,7 @@ Part2: Create _Keyword_ Table in SQLAlchemy Database (LOE: 2/3h)
 > * [HMI-057] - Create _Keyword_ Table with [HMI-055] keywords
 > * [HMI-058] - Link both _SubPeriod_ Table and _Keyword_ Table in a many-to-many relationship
 
+### Important Links to build relationships between tables:
 * Link to create [a bidirectional one-to-many relationship between classes](https://www.kite.com/python/examples/4729/sqlalchemy-add-a-bidirectional-one-to-many-relationship-between-classes)
 * Link to create [a bidirectional many-to-many relationship between classes](https://www.kite.com/python/examples/4838/sqlalchemy-add-a-bidirectional-many-to-many-relationship-between-classes)
 
