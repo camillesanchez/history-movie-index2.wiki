@@ -1,5 +1,7 @@
 ## [Overall Idea for the project](https://github.com/camillesanchez/history-movie-index2/wiki/Overall-Idea-for-this-project)
 
+This Web App will allow the user to select a time period and a subperiod on a timeline to get all the movies from this timeline. 
+
 ## [Solution Architecture & Architecture Flow](https://github.com/camillesanchez/history-movie-index2/wiki/Solution-Architecture-&-Architecture-Flow)
 
 ## Current Website:
