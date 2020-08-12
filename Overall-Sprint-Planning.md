@@ -89,7 +89,8 @@ total of sprints = 12 sessions - 2 (first and last) = 10 sessions/ sprints
 > * [HMI-083] - Improve Web App design
 
 ## Sprint 10 (August 5)
-Reviewing or Catching the steps not completed
+* Reviewing or Catching the steps not completed
+* Deploying the Web App
 
 ## Final Class (August 12)
 * Presentation - Check on the full functionality of the project
