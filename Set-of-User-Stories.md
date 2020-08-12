@@ -7,7 +7,7 @@ An MVP solution that will allow me to find movies set in a specific period in Hi
 ![overall image](https://github.com/camillesanchez/history-movie-index2/blob/master/photos/wiki/general.png)
 
 * User interaction with Website:
-![website template](https://github.com/camillesanchez/history-movie-index2/blob/master/photos/wiki/Website.png)
+![website template](https://github.com/camillesanchez/history-movie-index2/blob/my_working_branch/Docs%20for%20Wiki/photos/Website.png)
 
 # User Stories:
 
