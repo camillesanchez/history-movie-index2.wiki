@@ -2,7 +2,12 @@
 
 This Web App will allow the user to select a time period and a subperiod on a timeline to get all the movies from this timeline. 
 
-## [Solution Architecture](https://github.com/camillesanchez/history-movie-index2/wiki/Solution-Architecture-&-Architecture-Flow)
+## [Solution Architecture](https://github.com/camillesanchez/history-movie-index2/wiki/Solution-Architecture)
+
+## What did we do:
+
+<img src="https://github.com/camillesanchez/history-movie-index2/blob/my_working_branch/Docs%20for%20Wiki/photos/general.png" width="900"/>
+
 
 ## Current Website:
 
