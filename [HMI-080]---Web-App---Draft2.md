@@ -2,7 +2,7 @@
 
 **Priority:** Priority 6
 
-**Level of Effort (LOE) Estimate:** 10/12 hours
+**Level of Effort (LOE) Estimate:** 14/18 hours
 
 
 **As** {a web developer}, **I want to** {embelish the website and better the user experience when using the website}, **so that** {it is easier for the user to find the information he wants}.
