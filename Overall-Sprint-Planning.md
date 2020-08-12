@@ -16,39 +16,42 @@ total of sprints = 12 sessions - 2 (first and last) = 10 sessions/ sprints
 
 
 * [[HMI-020]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-020%5D---Overall-Research) - Overall Research - Part 1 (LOE: 3h)
-> * [[HMI-021]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-021%5D---Research-relational-database-vs-NoSQL-database)- Research [relational database](https://en.wikipedia.org/wiki/Relational_database) vs [NoSQL database](https://en.wikipedia.org/wiki/NoSQL), and choose appropriately for project.
-> * [[HMI-023]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-023%5D----Loose-Coupling) - What is Loose Coupling?
-> * [[HMI-024]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-024%5D---Architecture-Client-side-MVC) - Architecture Client side MVC
+> * Database: [[HMI-021]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-021%5D---RDBMS-vs-NoSQL-database)- Research [RDBMS](https://en.wikipedia.org/wiki/Relational_database) vs [NoSQL](https://en.wikipedia.org/wiki/NoSQL) databases, and choose appropriately for project.
+> * Write Code: [[HMI-022]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-022%5D----Loose-Coupling) - What is Loose Coupling?
+> * Architecture:   [[HMI-023]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-023%5D---Architecture-Client-side-MVC) - Architecture Client side MVC
 
 ## Sprint 4 (June 24)
 
 * [[HMI-020]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-020%5D---Overall-Research) - Overall Research - Part 2 (LOE: 4h) 
-> * [[HMI-025]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-025%5D---Learn-basics-of-Git-&-GitHub) - Learn Git & GitHub
-> * [[HMI-026]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-026%5D----Structuring-Project-with-Correct-Documentation) - Structuring Project with Correct Documentation
-> * [[HMI-027]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-027%5D---Creating-Virtual-Environments) - Creating Virtual Environments
-> * [[HMI-028]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-028%5D----Write-a-README-file) - Write a README file
+> * Platform: [[HMI-024]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-024%5D---Learn-basics-of-Git-&-GitHub) - Learn Git & GitHub
+> * Organization: [[HMI-025]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-025%5D----Structuring-Project-with-Correct-Documentation) - Structuring Project with Correct Documentation
+> * Write Code: [[HMI-026]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-026%5D---Creating-Virtual-Environments) - Creating Virtual Environments
+> * Write Code: [[HMI-027]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-027%5D----Write-a-README-file) - Write a README file
 
 * [[HMI-030]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-030%5D---Main-movie-database-research) - Main movie database research (LOE: 3h)
-> * [[HMI-031]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-031%5D---Read-the-documentation-de-database) - Read the documentation de database
-> * [HMI-032] - Study code of database
-> * [HMI-033] - Check how to retrieve data from database
+> * [[HMI-031]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-031%5D--Read-the-documentation-of-database-&-Study-code-of-database) - Read the documentation of database & Study code of database
+> * [[HMI-032]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-032%5D---Retrieve-data-from-database) - Retrieve data from database
 
 ## Sprint 5 (July 1)
 
 * [[HMI-020]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-020%5D---Overall-Research) - Overall Research - Part 3 (LOE: 5h) 
-> * [[HMI-022]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-022%5D--Which-NoSQL-database-to-use%3F)- Which NoSQL database to use?
-> * [[HMI-029]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-030%5D---Learn-React-to-Build-Website) - Learn React to build website
+> * Platform: [[HMI-028]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-028%5D---Learn-React-to-Build-Website) - Learn React to build website
 
 * [[HMI-040]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-040%5D---Algorithm-basic) - Algorithm - basic - Part 1 (LOE: 6/8h)
-> * [HMI-041] - Create a dictionary with every historical period and their associated keywords
-> * [HMI-042] - Compare dictionary keywords with words in specific categories (film type, title, synopsis)
-> * [HMI-043] - Search for key terms to differentiate the 3 categories of film + create list/ dict of terms
+> * [[HMI-041]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-041%5D---Create-a-dictionary-with-every-historical-period-and-their-associated-keywords) - Create a dictionary with every historical period, and their keywords
+> * [HMI-042] - Use SQLAlchemy database to sort to select film from a subperiod in database:
+> * [HMI-043] - Check the database for films sorting and keyword accurateness
 
 * [[HMI-050]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-050%5D---New-Database-Creation) - Create New Database - Part1 (LOE: 5/6h)
-> * [HMI-051] - Research and learn selected No-SQL database
-> * [HMI-052] - Create the structure for the No-SQL database
+> * [[HMI-051]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-051%5D---IMDb-keywords-to-use-to-compare-with-historical-dictionary) - IMDb mo to use to compare with historical dictionary (film type, title, synopsis)
+> * [HMI-052] - Import data: 1. using IMDb dataset (title.basics.tsv) (IMDB ID, Movie Titles (primary and original), Genres, Release date, runtime, year), and 2. using the IMDbPY modules (plots, synopsis, directors, writers, cast, image_url and IMDb_url)
+> * [HMI-053] - Create the structure for the SQLAlchemy database (Image below)
+> * [HMI-054] - Create the  _Film_, _Genre_, _Plot_ and _Synopsis Table with [HMI-051] data (Film-Genre: many-to-many relationship/ Film-Synopsis & Film-Plots: 1 to many relationships)
 
 ## Sprint 6 (July 8)
+
+* [[HMI-020]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-020%5D---Overall-Research) - Overall Research - Part 3 (LOE: 5h) 
+> * Coding Language: [[HMI-029]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-029%5D%5D---Learn-Javascript) - Learn Javascript
 
 * [[HMI-040]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-040%5D---Algorithm-basic) - Algorithm - basic - Part2 (LOE: 8/10h)
 > * [HMI-044] - Code to sort the films based on [HMI-043]
@@ -56,14 +59,18 @@ total of sprints = 12 sessions - 2 (first and last) = 10 sessions/ sprints
 > * [HMI-046] - Check database for films sorting
 
 * [[HMI-050]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-050%5D---New-Database-Creation) - Create New Database - Part2 (LOE: 3/4h)
-> * [HMI-053] - Use Code to add the already sorted movies
-> * [HMI-054] - Check database for films sorting
+> * [[HMI-055]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-055%5D---Research-time-periods-&-Create-a-dictionary-or-JSON-to-store-all-historical-periods,-subperiods,-dates,-locations-and-associated-keywords) - Research timeperiods & Create a dictionary or JSON to store all historical periods, subperiods, dates, locations and associated keywords
+> * [HMI-056] - Create _Period_ & _SubPeriod_ Tables with [HMI-054] data on the periods (do not include keywords), and Link _Period_ Table to _SubPeriod_ Table in a 1-to-many relationship.
 
 * [[HMI-070]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-070%5D---Web-App---Draft1) - Web App - Draft1 - Part1 (LOE: 6/8h)
 > * [HMI-071] - Start building independently the REACT Frontend and the FLASK Backend
 > * [HMI-072] - Create 2 pages: 1. for a timeline with Periods and 2. for a timeline with Subperiods => user will click on the period which will open the associated subperiods from that period in a timeline in a new page
 
 ## Sprint 7 (July 15)
+
+* [[HMI-050]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-050%5D---New-Database-Creation) - Create New Database - Part2 (LOE: 3/4h)
+> * [HMI-057] - Create _Keyword_ Table with [HMI-055] keywords
+> * [HMI-058] - Link both _SubPeriod_ Table and _Keyword_ Table in a many-to-many relationship
 
 * [[HMI-070]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-070%5D---Web-App---Draft1) - Web App - Draft1 - Part2 (LOE: 5/6h)
 > * [HMI-073] - Create a page with icons for each film (film title, plot, image for film)
