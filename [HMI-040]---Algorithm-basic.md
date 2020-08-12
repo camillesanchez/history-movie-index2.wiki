@@ -15,7 +15,7 @@
 **Tasks:**
 
 > * [[HMI-041]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-041%5D---Create-a-dictionary-with-every-historical-period-and-their-associated-keywords) - Create a dictionary with every historical period, and their keywords
-> * [HMI-041] - Use SQLAlchemy database to sort to select film from a subperiod in database:
+> * [HMI-042] - Use SQLAlchemy database to sort to select film from a subperiod in database:
 
     select f.*
     from film f
@@ -26,6 +26,6 @@
         join subperiod s on ks.subperiod_id = s.id
     where s.id = (id number)
 
-> * [HMI-046] - Check the database for films sorting and keyword accurateness
+> * [HMI-043] - Check the database for films sorting and keyword accurateness
 
 ### Note: keywords need to be reviewed so that the sorting is more accurate.
