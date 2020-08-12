@@ -59,36 +59,30 @@ total of sprints = 12 sessions - 2 (first and last) = 10 sessions/ sprints
 > * [HMI-053] - Use Code to add the already sorted movies
 > * [HMI-054] - Check database for films sorting
 
-* [[HMI-070]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-070%5D---Web-App---Draft1) - Web App - Draft1 - Part1 (LOE: 5/6h)
-> * [HMI-071] - Create a timeline by centuries
-> * [HMI-072] - Once century seleted, make all events in this century appear
-> * [HMI-073] - For specific event, make themes appear
-> * [HMI-074] - Create button with different film types
+* [[HMI-070]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-070%5D---Web-App---Draft1) - Web App - Draft1 - Part1 (LOE: 6/8h)
+> * [HMI-071] - Start building independently the REACT Frontend and the FLASK Backend
+> * [HMI-072] - Create 2 pages: 1. for a timeline with Periods and 2. for a timeline with Subperiods => user will click on the period which will open the associated subperiods from that period in a timeline in a new page
 
 ## Sprint 7 (July 15)
 
 * [[HMI-070]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-070%5D---Web-App---Draft1) - Web App - Draft1 - Part2 (LOE: 5/6h)
-> * [HMI-075] - Once film type selected, list of films appear
-> * [HMI-076] - Once film selected, list of information of film appear + blurb on time period
-> * [HMI-077] - Make return buttons
-> * [HMI-078] - Make menu bar
-> * [HMI-079] - Test all above functions to ensure full functionning of web app
+> * [HMI-073] - Create a page with icons for each film (film title, plot, image for film)
+> * [HMI-074] - Create a page for the selected film with all the information of the film (+ potentially a blurb on time period)
+> * [HMI-075] - Make return button from selected film page to list of films
+> * [HMI-075] - Make menu bar
 
 ## Sprint 8 (July 22)
 * [[HMI-060]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-060%5D---Algorithm---intermediate) - Algorithm - intermediate (LOE: 8/10h)
 > * [HMI-061] - Look at the sorting of the films and code additional lines to be more specific
 
 ## Sprint 9 (July 29)
-* [[HMI-080]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-080%5D---Web-App---Draft2) - Web App - Draft2 (LOE: 10/12h)
-> * [HMI-081] - Improve design
-> * [HMI-082] - Create option to create user profiles
-> * [HMI-083] - Create an option to report an error in the categorizing of the films
-> * [HMI-084] - Create option for historian profiles to comment/grade accuracy
-> * [HMI-085] - Test all above functions to ensure full functionning of web app
+* [[HMI-080]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-080%5D---Web-App---Draft2) - Web App - Draft2 (LOE: 14/18h)
+> * [HMI-081] - Link Flask & React Improve design
+> * [HMI-082] - Get Data from database and send it via Flask to React as a JSON
+> * [HMI-083] - Improve Web App design
 
 ## Sprint 10 (August 5)
-* [[HMI-090]](https://github.com/camillesanchez/history-movie-index2/wiki/%5BHMI-090%5D---Algorithm---Advanced) - Algorithm - Advanced (LOE: 8/10h)
-> * [HMI-091] - Look at the sorting of the films and code additional lines to be more specific
+Reviewing or Catching the steps not completed
 
 ## Final Class (August 12)
 * Presentation - Check on the full functionality of the project
